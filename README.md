@@ -29,16 +29,16 @@ The project documentation and supporting analysis are available in the GitHub re
 
 The project was developed using Python and PySpark notebooks in Databricks. The notebooks are also maintained in the GitHub repository.
 
-1. [01 — Create Customer Scope](https://github.com/saiprakash-db/subscription-churn-prediction-databricks/blob/main/notebooks/01_create_customer_scope.ipynb)
-2. [02 — Clean Members](https://github.com/saiprakash-db/subscription-churn-prediction-databricks/blob/main/notebooks/02_clean_members.ipynb)
-3. [03 — Process User Logs](https://github.com/saiprakash-db/subscription-churn-prediction-databricks/blob/main/notebooks/03_process_user_logs.ipynb)
-4. [04 — Feature Engineering](https://github.com/saiprakash-db/subscription-churn-prediction-databricks/blob/main/notebooks/04_feature_engineering.ipynb)
-5. [05 — Temporal Leakage Audit](https://github.com/saiprakash-db/subscription-churn-prediction-databricks/blob/main/notebooks/05_temporal_leakage_audit.ipynb)
-6. [06 — Build ML Dataset](https://github.com/saiprakash-db/subscription-churn-prediction-databricks/blob/main/notebooks/06_build_ml_dataset.ipynb)
-7. [07 — Cohort Retention Analysis](https://github.com/saiprakash-db/subscription-churn-prediction-databricks/blob/main/notebooks/07_cohort_retention_analysis.ipynb)
-8. [08 — Train Churn Model](https://github.com/saiprakash-db/subscription-churn-prediction-databricks/blob/main/notebooks/08_train_churn_model.ipynb)
-9. [09 — Model Evaluation & MLflow](https://github.com/saiprakash-db/subscription-churn-prediction-databricks/blob/main/notebooks/09_model_evaluation_mlflow.ipynb)
-10. [10 — Business Insights](https://github.com/saiprakash-db/subscription-churn-prediction-databricks/blob/main/notebooks/10_business_insights.ipynb)
+1. [01: Create Customer Scope](https://github.com/saiprakash-db/subscription-churn-prediction-databricks/blob/main/notebooks/01_create_customer_scope.ipynb)
+2. [02: Clean Members](https://github.com/saiprakash-db/subscription-churn-prediction-databricks/blob/main/notebooks/02_clean_members.ipynb)
+3. [03: Process User Logs](https://github.com/saiprakash-db/subscription-churn-prediction-databricks/blob/main/notebooks/03_process_user_logs.ipynb)
+4. [04: Feature Engineering](https://github.com/saiprakash-db/subscription-churn-prediction-databricks/blob/main/notebooks/04_feature_engineering.ipynb)
+5. [05: Temporal Leakage Audit](https://github.com/saiprakash-db/subscription-churn-prediction-databricks/blob/main/notebooks/05_temporal_leakage_audit.ipynb)
+6. [06: Build ML Dataset](https://github.com/saiprakash-db/subscription-churn-prediction-databricks/blob/main/notebooks/06_build_ml_dataset.ipynb)
+7. [07: Cohort Retention Analysis](https://github.com/saiprakash-db/subscription-churn-prediction-databricks/blob/main/notebooks/07_cohort_retention_analysis.ipynb)
+8. [08: Train Churn Model](https://github.com/saiprakash-db/subscription-churn-prediction-databricks/blob/main/notebooks/08_train_churn_model.ipynb)
+9. [09: Model Evaluation & MLflow](https://github.com/saiprakash-db/subscription-churn-prediction-databricks/blob/main/notebooks/09_model_evaluation_mlflow.ipynb)
+10. [10: Business Insights](https://github.com/saiprakash-db/subscription-churn-prediction-databricks/blob/main/notebooks/10_business_insights.ipynb)
 
 > These links point to the project files stored in GitHub and represent the notebooks used in the Databricks batch pipeline.
 
@@ -391,10 +391,10 @@ The dashboard uses a dark professional theme with navy-blue accents and white ty
 
 The dashboard presents four key KPIs:
 
-- Total Customers — **200K**
-- Churned Customers — **13K**
-- Churn Rate — **6.39%**
-- Model ROC-AUC — **0.9465**
+- Total Customers: **200K**
+- Churned Customers: **13K**
+- Churn Rate: **6.39%**
+- Model ROC-AUC: **0.9465**
 
 ### Interactive Filters
 
